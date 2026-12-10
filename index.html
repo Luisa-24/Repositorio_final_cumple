@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cuenta regresiva de cumpleaños</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="sky" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <div class="cast" id="cast" aria-hidden="true"></div>
+  <p class="eyebrow" id="eyebrow">Cuenta regresiva</p>
+  <h1 id="titulo">Falta poco</h1>
+  <div class="tiles" role="timer" aria-label="Tiempo que falta">
+    <div class="tile"><b id="c-d">00</b><span>días</span></div>
+    <div class="tile"><b id="c-h">00</b><span>horas</span></div>
+    <div class="tile"><b id="c-m">00</b><span>min</span></div>
+    <div class="tile"><b id="c-s">00</b><span>seg</span></div>
+  </div>
+  <p class="regalo" id="regalo"></p>
+  <p class="fin-sub">Toca la pantalla para lanzar más fuegos artificiales.</p>
+  <div class="fotos" id="fotos"></div>
+</header>
+
+<section class="adv" aria-labelledby="t-adv">
+  <h2 id="t-adv">Calendario de adviento</h2>
+  <p class="lead" id="lead"></p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer class="foot">Hecho con cariño <span id="corazon" style="cursor:default" aria-hidden="true">♥</span></footer>
+
+<dialog id="modal" aria-labelledby="m-titulo">
+  <form method="dialog" class="m-body">
+    <p id="m-fecha"></p>
+    <h3 id="m-titulo"></h3>
+    <p id="m-texto"></p>
+    <p id="m-regla" hidden></p>
+    <button class="btn" type="submit">Cerrar</button>
+  </form>
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
